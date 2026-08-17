@@ -1,0 +1,1474 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Buat Cacaa Cantikk 💗</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Pacifico&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    color: white;
+    overflow-x: hidden;
+
+    background:
+        radial-gradient(circle at 10% 10%, #ff8fc7 0%, transparent 28%),
+        radial-gradient(circle at 90% 90%, #9c6cff 0%, transparent 30%),
+        linear-gradient(135deg, #21001f, #3b0039, #17001d);
+}
+
+/* =========================
+   BACKGROUND
+========================= */
+
+.bg {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.blob {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    filter: blur(90px);
+    opacity: .2;
+}
+
+.blob.one {
+    background: #ff4fa3;
+    top: -100px;
+    left: -100px;
+}
+
+.blob.two {
+    background: #8d5cff;
+    bottom: -100px;
+    right: -100px;
+}
+
+/* =========================
+   FLOATING EMOJI
+========================= */
+
+#floating {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.float {
+    position: absolute;
+    bottom: -50px;
+    animation: naik linear forwards;
+}
+
+@keyframes naik {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+    position: fixed;
+    top: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: min(900px, 92%);
+
+    padding: 13px 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(255,255,255,.09);
+    border: 1px solid rgba(255,255,255,.15);
+
+    border-radius: 50px;
+
+    backdrop-filter: blur(18px);
+
+    z-index: 100;
+
+    box-shadow:
+        0 15px 50px rgba(0,0,0,.25);
+}
+
+.logo {
+    font-family: 'Pacifico', cursive;
+    color: #ff9ccc;
+    font-size: 21px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    margin-left: 15px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ff8fc4;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 120px 20px 70px;
+
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 850px;
+}
+
+.small-badge {
+    display: inline-block;
+
+    padding: 9px 18px;
+
+    background: rgba(255,255,255,.08);
+
+    border: 1px solid rgba(255,255,255,.15);
+
+    border-radius: 50px;
+
+    font-size: 13px;
+
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Pacifico', cursive;
+
+    font-size: clamp(55px, 12vw, 110px);
+
+    line-height: 1.1;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ffffff,
+            #ff8ec5,
+            #d8b5ff,
+            #ffffff
+        );
+
+    background-size: 300%;
+
+    -webkit-background-clip: text;
+
+    color: transparent;
+
+    animation: warna 5s linear infinite;
+}
+
+@keyframes warna {
+    from {
+        background-position: 0%;
+    }
+
+    to {
+        background-position: 300%;
+    }
+}
+
+.hero-sub {
+    margin-top: 20px;
+
+    font-size: clamp(17px, 3vw, 23px);
+
+    color: #ffe0ee;
+}
+
+.typing {
+    margin-top: 12px;
+
+    color: #ff9dcc;
+
+    min-height: 28px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.buttons {
+    margin-top: 32px;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+.btn {
+    border: none;
+
+    padding: 14px 23px;
+
+    border-radius: 50px;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px) scale(1.03);
+}
+
+.pink {
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff4f9e,
+            #b45cff
+        );
+
+    box-shadow:
+        0 12px 35px rgba(255,70,160,.3);
+}
+
+.green {
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #25d366,
+            #128c7e
+        );
+
+    box-shadow:
+        0 12px 35px rgba(37,211,102,.25);
+}
+
+.dark {
+    color: white;
+
+    background: rgba(255,255,255,.08);
+
+    border: 1px solid rgba(255,255,255,.15);
+}
+
+/* =========================
+   SECTION
+========================= */
+
+section {
+    position: relative;
+
+    z-index: 2;
+
+    padding: 95px 20px;
+}
+
+.container {
+    max-width: 950px;
+
+    margin: auto;
+}
+
+.title {
+    text-align: center;
+
+    margin-bottom: 45px;
+}
+
+.title h2 {
+    font-family: 'Pacifico', cursive;
+
+    color: #ff9dcc;
+
+    font-size: clamp(34px, 6vw, 50px);
+}
+
+.title p {
+    margin-top: 10px;
+
+    color: #d9bfd5;
+}
+
+/* =========================
+   MOOD CARD
+========================= */
+
+.mood-card {
+    text-align: center;
+
+    padding: 45px 25px;
+
+    border-radius: 30px;
+
+    background: rgba(255,255,255,.07);
+
+    border: 1px solid rgba(255,255,255,.14);
+
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,.25);
+}
+
+.mood-face {
+    font-size: 80px;
+
+    display: block;
+
+    margin-bottom: 20px;
+
+    transition: .3s;
+}
+
+.mood-card h3 {
+    font-size: 27px;
+
+    color: #ffb2d4;
+
+    margin-bottom: 13px;
+}
+
+.mood-card p {
+    color: #e4cedf;
+
+    line-height: 1.8;
+
+    max-width: 650px;
+
+    margin: auto;
+}
+
+.mood-buttons {
+    margin-top: 30px;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+/* =========================
+   GAMON
+========================= */
+
+.gamon {
+    padding: 45px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,105,170,.12),
+            rgba(150,90,255,.08)
+        );
+
+    border-radius: 30px;
+
+    border: 1px solid rgba(255,255,255,.13);
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.2);
+}
+
+.gamon h3 {
+    text-align: center;
+
+    color: #ff9dca;
+
+    font-size: 28px;
+
+    margin-bottom: 25px;
+}
+
+.gamon p {
+    color: #e8d4e2;
+
+    line-height: 1.9;
+
+    margin-bottom: 18px;
+}
+
+.highlight {
+    text-align: center;
+
+    padding: 22px;
+
+    margin-top: 25px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,.06);
+
+    color: #ffc1dd;
+
+    font-weight: 600;
+}
+
+/* =========================
+   GAME
+========================= */
+
+.game-card {
+    text-align: center;
+
+    padding: 40px 25px;
+
+    border-radius: 30px;
+
+    background: rgba(255,255,255,.07);
+
+    border: 1px solid rgba(255,255,255,.14);
+
+    backdrop-filter: blur(15px);
+}
+
+.game-card h3 {
+    color: #ffb1d4;
+
+    font-size: 27px;
+
+    margin-bottom: 12px;
+}
+
+.game-card p {
+    color: #d9c2d5;
+
+    margin-bottom: 25px;
+}
+
+#gameText {
+    min-height: 65px;
+
+    color: #fff;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+}
+
+.game-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+
+    margin-top: 25px;
+}
+
+/* =========================
+   LOVE MESSAGE
+========================= */
+
+.message {
+    text-align: center;
+
+    max-width: 750px;
+
+    margin: auto;
+
+    padding: 45px 30px;
+
+    border-radius: 30px;
+
+    background: rgba(255,255,255,.06);
+
+    border: 1px solid rgba(255,255,255,.13);
+}
+
+.message .emoji {
+    font-size: 65px;
+
+    margin-bottom: 20px;
+}
+
+.message h3 {
+    font-family: 'Pacifico', cursive;
+
+    color: #ff9dca;
+
+    font-size: 31px;
+
+    margin-bottom: 20px;
+}
+
+.message p {
+    color: #e4cedf;
+
+    line-height: 1.9;
+
+    margin-bottom: 17px;
+}
+
+/* =========================
+   POPUP
+========================= */
+
+.popup {
+    position: fixed;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+    background: rgba(10,0,15,.78);
+
+    backdrop-filter: blur(10px);
+
+    z-index: 999;
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition: .3s;
+}
+
+.popup.active {
+    opacity: 1;
+
+    pointer-events: auto;
+}
+
+.popup-box {
+    width: 100%;
+
+    max-width: 500px;
+
+    padding: 40px 28px;
+
+    border-radius: 30px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #390032,
+            #190020
+        );
+
+    border: 1px solid rgba(255,255,255,.17);
+
+    box-shadow:
+        0 30px 100px rgba(0,0,0,.5);
+
+    transform: scale(.7);
+
+    transition: .4s;
+}
+
+.popup.active .popup-box {
+    transform: scale(1);
+}
+
+.popup-emoji {
+    font-size: 75px;
+}
+
+.popup-box h2 {
+    font-family: 'Pacifico', cursive;
+
+    color: #ff9dca;
+
+    margin: 15px 0;
+}
+
+.popup-box p {
+    color: #e8d2e2;
+
+    line-height: 1.8;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    position: relative;
+
+    z-index: 2;
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    color: #a98ca6;
+
+    border-top: 1px solid rgba(255,255,255,.1);
+}
+
+footer span {
+    color: #ff8fc2;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:700px) {
+
+    nav {
+        padding: 11px 15px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    nav a {
+        font-size: 10px;
+
+        margin-left: 7px;
+    }
+
+    section {
+        padding: 70px 17px;
+    }
+
+    .gamon {
+        padding: 30px 22px;
+    }
+
+    .mood-card {
+        padding: 35px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+
+<div class="bg">
+    <div class="blob one"></div>
+    <div class="blob two"></div>
+</div>
+
+<div id="floating"></div>
+
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">
+        Buat Cacaa 💗
+    </div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#ngambek">Ngambek</a>
+        <a href="#gamon">Gamon</a>
+        <a href="#pesan">Pesan</a>
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="small-badge">
+            🚨 Pesan penting untuk Cacaa
+        </div>
+
+        <h1>
+            Cacaa Cantikk
+        </h1>
+
+        <div class="hero-sub">
+            Jangan ngambek terus donggg 😭💗
+        </div>
+
+        <div
+            class="typing"
+            id="typing">
+        </div>
+
+        <div class="buttons">
+
+            <a
+                href="#ngambek"
+                class="btn pink">
+                🥺 Bujuk Aku
+            </a>
+
+            <button
+                class="btn dark"
+                onclick="kejutan()">
+                🎁 Ada Kejutan
+            </button>
+
+            <!-- WHATSAPP -->
+
+            <a
+                class="btn green"
+                target="_blank"
+                href="https://wa.me/6281234567890?text=Hai%20Cacaa%20%F0%9F%98%AD%20Jangan%20ngambek%20lagi%20yaaa%20%F0%9F%92%97">
+
+                💬 Chat Cacaa
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- NGAMBEK -->
+
+<section id="ngambek">
+
+    <div class="container">
+
+        <div class="title">
+
+            <h2>
+                Cacaa Lagi Ngambek? 😤
+            </h2>
+
+            <p>
+                Tenang... ada tim pembujuk profesional di sini 😭
+            </p>
+
+        </div>
+
+
+        <div class="mood-card">
+
+            <span
+                class="mood-face"
+                id="mood">
+                😤
+            </span>
+
+            <h3 id="moodTitle">
+                Jangan marah donggg...
+            </h3>
+
+            <p id="moodText">
+                Aku nggak mau lihat Cacaa sedih atau ngambek.
+                Senyum dong, lebih cantik kalau senyum. 🥺💗
+            </p>
+
+
+            <div class="mood-buttons">
+
+                <button
+                    class="btn pink"
+                    onclick="baik()">
+                    🥺 Iya deh...
+                </button>
+
+                <button
+                    class="btn dark"
+                    id="noButton"
+                    onclick="kabur()">
+                    😤 Nggak mau!
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GAMON -->
+
+<section id="gamon">
+
+    <div class="container">
+
+        <div class="title">
+
+            <h2>
+                Jangan Gamon Terus 🥺
+            </h2>
+
+            <p>
+                Aku nggak nyuruh kamu melupakan semuanya dalam sehari.
+            </p>
+
+        </div>
+
+
+        <div class="gamon">
+
+            <h3>
+                Buat Cacaa yang masih kepikiran mantan 💔
+            </h3>
+
+            <p>
+                Cacaa, aku tahu mungkin masa lalu masih
+                sering muncul di pikiran kamu.
+                Dan menurutku itu wajar.
+            </p>
+
+            <p>
+                Aku nggak akan maksa kamu buat langsung lupa.
+                Perasaan memang nggak punya tombol
+                <b>"hapus permanen"</b>. 😭
+            </p>
+
+            <p>
+                Tapi jangan sampai seseorang dari masa lalu
+                membuat kamu lupa menikmati kehidupan kamu
+                yang sekarang.
+            </p>
+
+            <p>
+                Kalau dulu pernah bahagia, syukuri.
+                Kalau dulu pernah sakit, jadikan pelajaran.
+                Tapi setelah itu...
+                <b>pelan-pelan jalan lagi. 🌷</b>
+            </p>
+
+            <p>
+                Kamu berhak punya hari-hari yang lebih tenang,
+                lebih banyak ketawa, dan lebih banyak hal
+                menyenangkan yang belum kamu temui.
+            </p>
+
+            <div class="highlight">
+
+                💗 Masa lalu boleh dikenang,
+                tapi jangan sampai masa depan
+                ikut ditinggalkan.
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MINI GAME -->
+
+<section>
+
+    <div class="container">
+
+        <div class="title">
+
+            <h2>
+                Tes Kecil Buat Cacaa 😆
+            </h2>
+
+            <p>
+                Jawab satu pertanyaan penting.
+            </p>
+
+        </div>
+
+
+        <div class="game-card">
+
+            <h3>
+                Kalau lagi sedih...
+            </h3>
+
+            <p>
+                Apa yang harus dilakukan Cacaa?
+            </p>
+
+            <div id="gameText">
+                Pilih jawaban di bawah ini 👇
+            </div>
+
+
+            <div class="game-buttons">
+
+                <button
+                    class="btn dark"
+                    onclick="jawab(1)">
+                    😭 Nangis terus
+                </button>
+
+                <button
+                    class="btn dark"
+                    onclick="jawab(2)">
+                    😴 Tidur seharian
+                </button>
+
+                <button
+                    class="btn pink"
+                    onclick="jawab(3)">
+                    😎 Bangkit pelan-pelan
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PESAN -->
+
+<section id="pesan">
+
+    <div class="container">
+
+        <div class="title">
+
+            <h2>
+                Pesan Terakhir 💌
+            </h2>
+
+            <p>
+                Dari seseorang yang sedang senang mengenal kamu.
+            </p>
+
+        </div>
+
+
+        <div class="message">
+
+            <div class="emoji">
+                🥺💗
+            </div>
+
+            <h3>
+                Cacaa...
+            </h3>
+
+            <p>
+                Aku memang belum jadi siapa-siapa buat kamu.
+                Jadi aku juga nggak mau memaksa kamu
+                untuk memilih atau melupakan seseorang.
+            </p>
+
+            <p>
+                Aku cuma pengen kamu bahagia.
+                Kalau kamu lagi sedih, semoga website kecil
+                ini bisa bikin kamu senyum sedikit.
+            </p>
+
+            <p>
+                Kalau kamu lagi ngambek,
+                semoga kamu cepat baikan.
+            </p>
+
+            <p>
+                Dan kalau kamu masih gamon,
+                nggak apa-apa...
+                pelan-pelan aja.
+            </p>
+
+            <p>
+                Yang penting jangan berhenti menikmati
+                hidup kamu sendiri. 🌷
+            </p>
+
+            <p>
+                <b>
+                    Tetap senyum ya, Cacaa Cantikk. 💗
+                </b>
+            </p>
+
+            <div class="buttons">
+
+                <button
+                    class="btn pink"
+                    onclick="kejutan()">
+
+                    💖 Aku Sudah Senyum
+
+                </button>
+
+                <a
+                    class="btn green"
+                    target="_blank"
+                    href="https://wa.me/6281234567890?text=Haiii%20%F0%9F%98%AD%20Aku%20udah%20nggak%20ngambek%20lagi%20hehe%20%F0%9F%92%97">
+
+                    💬 Chat Kamu
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    Dibuat dengan ❤️ untuk
+
+    <span>
+        Cacaa Cantikk
+    </span>
+
+    <br><br>
+
+    Semoga hari ini Cacaa senyum lagi. 🌷
+
+</footer>
+
+
+<!-- POPUP -->
+
+<div
+    class="popup"
+    id="popup">
+
+    <div class="popup-box">
+
+        <div class="popup-emoji">
+            🎉💗
+        </div>
+
+        <h2>
+            Yeayyy!
+        </h2>
+
+        <p>
+            Cacaa sudah senyum! 😭💗
+            <br><br>
+            Nahhh gitu dong.
+            Jangan kebanyakan mikirin masa lalu yaa.
+            Hari ini harus lebih bahagia daripada kemarin. 🌷
+            <br><br>
+            Kalau masih sedih, ngobrol aja.
+            Jangan dipendam sendirian. 🥺
+        </p>
+
+        <br>
+
+        <button
+            class="btn pink"
+            onclick="tutupPopup()">
+
+            💗 Okeee
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* =========================
+   TYPING
+========================= */
+
+const kata = [
+    "Jangan ngambek donggg 😭💗",
+    "Senyum kamu lebih bagus daripada muka ngambek 😭",
+    "Masa lalu cukup jadi cerita 🌷",
+    "Pelan-pelan move on yaa 🥺",
+    "Cacaa harus bahagia lagi 💗"
+];
+
+let index = 0;
+let huruf = 0;
+let hapus = false;
+
+function typing() {
+
+    const el =
+        document.getElementById("typing");
+
+    const text =
+        kata[index];
+
+    if (!hapus) {
+
+        el.textContent =
+            text.substring(
+                0,
+                huruf + 1
+            );
+
+        huruf++;
+
+        if (huruf === text.length) {
+
+            hapus = true;
+
+            setTimeout(
+                typing,
+                1500
+            );
+
+            return;
+        }
+
+    } else {
+
+        el.textContent =
+            text.substring(
+                0,
+                huruf - 1
+            );
+
+        huruf--;
+
+        if (huruf === 0) {
+
+            hapus = false;
+
+            index++;
+
+            if (index >= kata.length) {
+                index = 0;
+            }
+
+        }
+
+    }
+
+    setTimeout(
+        typing,
+        hapus ? 45 : 75
+    );
+}
+
+typing();
+
+
+/* =========================
+   FLOATING EMOJI
+========================= */
+
+const emoji = [
+    "💗",
+    "💖",
+    "💕",
+    "🥺",
+    "🌷",
+    "✨",
+    "😂"
+];
+
+function floatEmoji() {
+
+    const area =
+        document.getElementById("floating");
+
+    const item =
+        document.createElement("div");
+
+    item.className = "float";
+
+    item.textContent =
+        emoji[
+            Math.floor(
+                Math.random() * emoji.length
+            )
+        ];
+
+    item.style.left =
+        Math.random() * 100 + "%";
+
+    item.style.fontSize =
+        16 + Math.random() * 25 + "px";
+
+    item.style.animationDuration =
+        5 + Math.random() * 6 + "s";
+
+    area.appendChild(item);
+
+    setTimeout(
+        () => item.remove(),
+        12000
+    );
+}
+
+setInterval(
+    floatEmoji,
+    500
+);
+
+
+/* =========================
+   NGAMBEK
+========================= */
+
+let jumlahKabur = 0;
+
+function kabur() {
+
+    const button =
+        document.getElementById("noButton");
+
+    jumlahKabur++;
+
+    if (jumlahKabur < 5) {
+
+        const x =
+            Math.random() * 180 - 90;
+
+        const y =
+            Math.random() * 120 - 60;
+
+        button.style.transform =
+            `translate(${x}px,${y}px)`;
+
+    } else {
+
+        button.textContent =
+            "😭 Yaudah iya...";
+
+        button.style.transform =
+            "none";
+
+        document.getElementById("mood").textContent =
+            "🥺";
+
+        document.getElementById("moodTitle").textContent =
+            "Akhirnya luluh juga 😭💗";
+
+        document.getElementById("moodText").textContent =
+            "Nah gitu dong Cacaa. Sekarang senyum yaa. Jangan ngambek lama-lama.";
+
+    }
+
+}
+
+
+function baik() {
+
+    document.getElementById("mood").textContent =
+        "🥰";
+
+    document.getElementById("moodTitle").textContent =
+        "Yeay, Cacaa nggak ngambek lagi!";
+
+    document.getElementById("moodText").textContent =
+        "Makasih sudah mau senyum lagi. Sekarang jangan sedih-sedih yaa. Hari ini harus lebih baik! 💗";
+
+    for (let i = 0; i < 20; i++) {
+
+        setTimeout(
+            floatEmoji,
+            i * 60
+        );
+
+    }
+
+}
+
+
+/* =========================
+   MINI GAME
+========================= */
+
+function jawab(n) {
+
+    const text =
+        document.getElementById("gameText");
+
+    if (n === 1) {
+
+        text.innerHTML =
+            "Boleh nangis sebentar... tapi jangan lupa setelah itu usap air mata dan bangkit lagi. 🥺💗";
+
+    }
+
+    if (n === 2) {
+
+        text.innerHTML =
+            "Tidur boleh, tapi jangan sampai bangun-bangun masih gamon juga 😭😂";
+
+    }
+
+    if (n === 3) {
+
+        text.innerHTML =
+            "NAHHH INI JAWABAN YANG BENAR! 🎉 Pelan-pelan bangkit, nikmati hari ini, dan jangan biarkan masa lalu mengambil semua kebahagiaan kamu. 💗";
+
+        for (let i = 0; i < 25; i++) {
+
+            setTimeout(
+                floatEmoji,
+                i * 50
+            );
+
+        }
+
+    }
+
+}
+
+
+/* =========================
+   POPUP
+========================= */
+
+function kejutan() {
+
+    document
+        .getElementById("popup")
+        .classList.add("active");
+
+    for (let i = 0; i < 25; i++) {
+
+        setTimeout(
+            floatEmoji,
+            i * 50
+        );
+
+    }
+
+}
+
+
+function tutupPopup() {
+
+    document
+        .getElementById("popup")
+        .classList.remove("active");
+
+}
+
+
+/* KLIK DI LUAR POPUP */
+
+document
+    .getElementById("popup")
+    .addEventListener(
+        "click",
+        function(e) {
+
+            if (e.target === this) {
+                tutupPopup();
+            }
+
+        }
+    );
+
+
+/* =========================
+   MOUSE EFFECT
+========================= */
+
+document.addEventListener(
+    "mousemove",
+    function(e) {
+
+        const x =
+            (e.clientX /
+            window.innerWidth - .5) * 12;
+
+        const y =
+            (e.clientY /
+            window.innerHeight - .5) * 12;
+
+        document
+            .querySelector(".blob.one")
+            .style.transform =
+            `translate(${x}px,${y}px)`;
+
+        document
+            .querySelector(".blob.two")
+            .style.transform =
+            `translate(${-x}px,${-y}px)`;
+
+    }
+);
+
+</script>
+
+</body>
+</html>
