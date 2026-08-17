@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Cacaa Cantikk 💗</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Pacifico&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background:
+        radial-gradient(circle at top left, #ffb6d9 0%, transparent 35%),
+        radial-gradient(circle at bottom right, #c7a4ff 0%, transparent 35%),
+        linear-gradient(135deg, #16001f, #30002f, #18001f);
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND */
+
+.bg-glow {
+    position: fixed;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: .25;
+    z-index: -2;
+}
+
+.glow1 {
+    background: #ff4fa3;
+    top: -100px;
+    left: -100px;
+}
+
+.glow2 {
+    background: #8e5cff;
+    bottom: -100px;
+    right: -100px;
+}
+
+#hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.heart {
+    position: absolute;
+    bottom: -50px;
+    color: #ff6fae;
+    font-size: 20px;
+    animation: floatHeart linear forwards;
+    opacity: .8;
+    filter: drop-shadow(0 0 8px #ff4fa3);
+}
+
+@keyframes floatHeart {
+    0% {
+        transform: translateY(0) rotate(0deg) scale(.7);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: .9;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg) scale(1.3);
+        opacity: 0;
+    }
+}
+
+/* NAVBAR */
+
+nav {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(900px, 90%);
+    padding: 14px 25px;
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.15);
+    backdrop-filter: blur(15px);
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    box-shadow: 0 10px 40px rgba(0,0,0,.2);
+}
+
+.logo {
+    font-family: 'Pacifico', cursive;
+    color: #ff8bc4;
+    font-size: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ff8bc4;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px 60px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 8px 18px;
+    border: 1px solid rgba(255,255,255,.2);
+    background: rgba(255,255,255,.08);
+    border-radius: 50px;
+    font-size: 13px;
+    margin-bottom: 25px;
+    backdrop-filter: blur(10px);
+}
+
+.hero h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(55px, 10vw, 110px);
+    line-height: 1.1;
+    background: linear-gradient(90deg, #fff, #ff8bc4, #d9b4ff, #fff);
+    background-size: 300%;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: gradientText 5s infinite linear;
+}
+
+@keyframes gradientText {
+    0% {
+        background-position: 0%;
+    }
+
+    100% {
+        background-position: 300%;
+    }
+}
+
+.subtitle {
+    margin-top: 20px;
+    font-size: clamp(18px, 3vw, 25px);
+    color: #ffd6eb;
+}
+
+.typing {
+    margin-top: 15px;
+    color: #ff9fca;
+    font-size: 17px;
+    min-height: 30px;
+}
+
+.hero-buttons {
+    margin-top: 35px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    border: none;
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .3s;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-primary {
+    color: white;
+    background: linear-gradient(135deg, #ff4f9a, #b85cff);
+    box-shadow: 0 10px 30px rgba(255,70,160,.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 15px 40px rgba(255,70,160,.5);
+}
+
+.btn-secondary {
+    color: white;
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.2);
+}
+
+.btn-secondary:hover {
+    background: rgba(255,255,255,.15);
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-btn {
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    color: white;
+    box-shadow: 0 10px 30px rgba(37,211,102,.25);
+}
+
+.whatsapp-btn:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 15px 40px rgba(37,211,102,.45);
+}
+
+.whatsapp-icon {
+    font-size: 20px;
+    margin-right: 8px;
+}
+
+/* SECTION */
+
+section {
+    padding: 100px 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: 45px;
+    color: #ff9bca;
+}
+
+.section-title p {
+    margin-top: 10px;
+    color: #d8b9d2;
+}
+
+/* LOVE CARD */
+
+.love-card {
+    padding: 45px;
+    background: rgba(255,255,255,.07);
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: 30px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 20px 70px rgba(0,0,0,.25);
+    text-align: center;
+}
+
+.big-heart {
+    font-size: 75px;
+    animation: heartbeat 1.5s infinite;
+    display: inline-block;
+}
+
+@keyframes heartbeat {
+    0%,100% {
+        transform: scale(1);
+    }
+
+    25% {
+        transform: scale(1.15);
+    }
+
+    40% {
+        transform: scale(1);
+    }
+
+    60% {
+        transform: scale(1.15);
+    }
+}
+
+.love-card h3 {
+    font-size: 28px;
+    margin: 20px 0 15px;
+    color: #ffb2d5;
+}
+
+.love-card p {
+    color: #e7cfe2;
+    line-height: 1.9;
+}
+
+/* REASONS */
+
+.reasons {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.reason {
+    padding: 30px 25px;
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 25px;
+    transition: .35s;
+}
+
+.reason:hover {
+    transform: translateY(-10px);
+    background: rgba(255,255,255,.1);
+    box-shadow: 0 20px 40px rgba(255,70,160,.15);
+}
+
+.reason-icon {
+    font-size: 40px;
+    margin-bottom: 18px;
+}
+
+.reason h3 {
+    margin-bottom: 10px;
+    color: #ffacd0;
+}
+
+.reason p {
+    color: #d7bfd2;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* LETTER */
+
+.letter {
+    max-width: 750px;
+    margin: auto;
+    padding: 45px;
+    border-radius: 30px;
+    background: linear-gradient(
+        rgba(255,255,255,.08),
+        rgba(255,255,255,.04)
+    );
+    border: 1px solid rgba(255,255,255,.15);
+    box-shadow: 0 25px 80px rgba(0,0,0,.25);
+}
+
+.letter h3 {
+    color: #ff9bc7;
+    font-family: 'Pacifico', cursive;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.letter p {
+    color: #ecd8e7;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.signature {
+    text-align: right;
+    font-family: 'Pacifico', cursive;
+    color: #ff9bc7;
+    font-size: 24px;
+}
+
+/* FINAL */
+
+.final-box {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.final-box h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(35px,7vw,65px);
+    color: #ff9fc9;
+}
+
+.final-box p {
+    margin: 20px auto 30px;
+    max-width: 600px;
+    color: #ddc4d8;
+    line-height: 1.8;
+}
+
+/* POPUP */
+
+.popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(10,0,15,.75);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    opacity: 0;
+    pointer-events: none;
+    transition: .3s;
+    padding: 20px;
+}
+
+.popup.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.popup-card {
+    max-width: 500px;
+    width: 100%;
+    background: linear-gradient(135deg,#35002f,#1b0025);
+    border: 1px solid rgba(255,255,255,.2);
+    padding: 45px 30px;
+    border-radius: 30px;
+    text-align: center;
+    transform: scale(.7);
+    transition: .4s;
+    box-shadow: 0 30px 100px rgba(0,0,0,.5);
+}
+
+.popup.active .popup-card {
+    transform: scale(1);
+}
+
+.heart-big {
+    font-size: 75px;
+}
+
+.popup-card h2 {
+    font-family: 'Pacifico', cursive;
+    color: #ff9ac9;
+    margin: 15px 0;
+}
+
+.popup-card p {
+    color: #e9d3e3;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,.1);
+    color: #a98ca5;
+    position: relative;
+    z-index: 2;
+}
+
+footer span {
+    color: #ff7eb7;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:700px) {
+
+    nav {
+        padding: 12px 18px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    nav a {
+        margin-left: 8px;
+        font-size: 11px;
+    }
+
+    .reasons {
+        grid-template-columns: 1fr;
+    }
+
+    .love-card,
+    .letter {
+        padding: 30px 22px;
+    }
+
+    section {
+        padding: 75px 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg-glow glow1"></div>
+<div class="bg-glow glow2"></div>
+
+<div id="hearts"></div>
+
+<!-- NAVBAR -->
+<nav>
+
+    <div class="logo">
+        Untuk Cacaa 💗
+    </div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#pesan">Pesan</a>
+        <a href="#alasan">Alasan</a>
+        <a href="#surat">Surat</a>
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="badge">
+            💌 Sebuah website kecil untuk seseorang yang spesial
+        </div>
+
+        <h1>
+            Cacaa Cantikk
+        </h1>
+
+        <div class="subtitle">
+            Kamu adalah bagian terindah dari hari-hariku. 💗
+        </div>
+
+        <div class="typing" id="typing"></div>
+
+
+        <div class="hero-buttons">
+
+            <button
+                class="btn btn-primary"
+                onclick="scrollToSection('pesan')">
+
+                💖 Buka Pesanku
+
+            </button>
+
+
+            <button
+                class="btn btn-secondary"
+                onclick="showLove()">
+
+                💕 Klik Aku
+
+            </button>
+
+
+            <!-- TOMBOL WHATSAPP -->
+
+            <a
+                class="btn whatsapp-btn"
+                href="https://wa.me/628131473990?text=Hai%20Cacaa%20Cantikk%20%F0%9F%92%97%20Aku%20mau%20ngobrol%20sama%20kamu%20%F0%9F%A5%B0"
+                target="_blank">
+
+                <span class="whatsapp-icon">💬</span>
+
+                Chat Ritwan
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PESAN -->
+<section id="pesan">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>
+                Untuk Cacaa 💗
+            </h2>
+
+            <p>
+                Sedikit pesan dari hati yang paling dalam.
+            </p>
+
+        </div>
+
+
+        <div class="love-card">
+
+            <div class="big-heart">
+                💗
+            </div>
+
+            <h3>
+                Haiii...
+            </h3>
+
+            <p>
+                Aku cuma mau bilang kalau kamu itu seseorang
+                yang sangat berarti buat aku.
+                Terima kasih sudah hadir dan membuat hari-hariku
+                menjadi jauh lebih berwarna.
+            </p>
+
+            <br>
+
+            <p>
+                Mungkin aku nggak selalu bisa mengungkapkan
+                semuanya dengan kata-kata, tapi satu hal yang pasti...
+                aku sangat bersyukur bisa mengenal kamu. 🥺💗
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ALASAN -->
+<section id="alasan">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>
+                Kenapa Cacaa Spesial? 🌷
+            </h2>
+
+            <p>
+                Karena ada banyak hal yang bikin aku suka sama kamu.
+            </p>
+
+        </div>
+
+
+        <div class="reasons">
+
+            <div class="reason">
+
+                <div class="reason-icon">
+                    🥰
+                </div>
+
+                <h3>
+                    Senyummu
+                </h3>
+
+                <p>
+                    Senyum kamu selalu punya cara sendiri
+                    untuk bikin hari yang biasa menjadi lebih indah.
+                </p>
+
+            </div>
+
+
+            <div class="reason">
+
+                <div class="reason-icon">
+                    💗
+                </div>
+
+                <h3>
+                    Perhatianmu
+                </h3>
+
+                <p>
+                    Hal-hal kecil yang kamu lakukan
+                    ternyata sangat berarti buat aku.
+                </p>
+
+            </div>
+
+
+            <div class="reason">
+
+                <div class="reason-icon">
+                    ✨
+                </div>
+
+                <h3>
+                    Kamu
+                </h3>
+
+                <p>
+                    Bukan karena kamu sempurna,
+                    tapi karena kamu adalah kamu.
+                    Dan itu sudah cukup.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SURAT -->
+<section id="surat">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>
+                Surat Kecil 💌
+            </h2>
+
+            <p>
+                Untuk dibaca ketika kamu sedang merindukanku.
+            </p>
+
+        </div>
+
+
+        <div class="letter">
+
+            <h3>
+                Dear Cacaa...
+            </h3>
+
+            <p>
+                Kalau suatu hari kamu merasa dunia sedang
+                tidak berpihak kepadamu, ingatlah bahwa ada
+                seseorang yang selalu ingin melihat kamu tersenyum.
+            </p>
+
+            <p>
+                Aku mungkin bukan orang yang paling sempurna,
+                bukan juga orang yang selalu tahu harus berkata apa.
+                Tapi aku akan selalu berusaha membuat kamu merasa
+                dihargai, disayangi, dan tidak sendirian.
+            </p>
+
+            <p>
+                Jadi tetaplah menjadi Cacaa yang aku kenal.
+                Cacaa yang cantik, lucu, dan selalu punya
+                tempat spesial di hatiku. 💗
+            </p>
+
+            <p>
+                Terima kasih sudah menjadi bagian dari ceritaku.
+            </p>
+
+            <div class="signature">
+                Dari seseorang yang sayang kamu 💕
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL -->
+<section>
+
+    <div class="container">
+
+        <div class="final-box">
+
+            <h2>
+                Untuk Cacaa Cantikk 💗
+            </h2>
+
+            <p>
+                Kalau website ini bisa menyampaikan satu hal,
+                aku cuma ingin bilang...
+            </p>
+
+
+            <button
+                class="btn btn-primary"
+                onclick="showLove()">
+
+                💖 Aku Sayang Cacaa
+
+            </button>
+
+
+            <br><br>
+
+
+            <!-- TOMBOL WA KEDUA -->
+
+            <a
+                class="btn whatsapp-btn"
+                href="https://wa.me/628131473990?text=Hai%20Cacaa%20Cantikk%20%F0%9F%92%97"
+                target="_blank">
+
+                💬 Chat Ritwann di WhatsApp
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    Dibuat dengan ❤️ khusus untuk
+    <span>
+        Cacaa Cantikk
+    </span>
+
+    <br><br>
+
+    © 2026 — A little website made with love.
+
+</footer>
+
+
+<!-- POPUP -->
+
+<div class="popup" id="popup">
+
+    <div class="popup-card">
+
+        <div class="heart-big">
+            💖
+        </div>
+
+        <h2>
+            Cacaa Cantikk...
+        </h2>
+
+        <p>
+            Aku sayang kamu. ❤️
+            <br><br>
+            Jangan lupa senyum hari ini yaa.
+            Karena senyum kamu itu salah satu
+            hal favoritku. 🥰
+        </p>
+
+        <br>
+
+        <button
+            class="btn btn-primary"
+            onclick="closeLove()">
+
+            💗 Tutup
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* TYPING */
+
+const texts = [
+    "Kamu cantik banget hari ini... 💗",
+    "Semoga kamu selalu bahagia. 🌷",
+    "Terima kasih sudah hadir di hidupku. 🥺",
+    "Aku sayang Cacaa Cantikk. ❤️"
+];
+
+let textIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typeEffect() {
+
+    const element =
+        document.getElementById("typing");
+
+    const currentText =
+        texts[textIndex];
+
+    if (!deleting) {
+
+        element.textContent =
+            currentText.substring(
+                0,
+                charIndex + 1
+            );
+
+        charIndex++;
+
+        if (charIndex === currentText.length) {
+
+            deleting = true;
+
+            setTimeout(
+                typeEffect,
+                1800
+            );
+
+            return;
+        }
+
+    } else {
+
+        element.textContent =
+            currentText.substring(
+                0,
+                charIndex - 1
+            );
+
+        charIndex--;
+
+        if (charIndex === 0) {
+
+            deleting = false;
+
+            textIndex++;
+
+            if (textIndex >= texts.length) {
+                textIndex = 0;
+            }
+        }
+    }
+
+    setTimeout(
+        typeEffect,
+        deleting ? 45 : 80
+    );
+}
+
+typeEffect();
+
+
+/* FLOATING HEART */
+
+function createHeart() {
+
+    const container =
+        document.getElementById("hearts");
+
+    const heart =
+        document.createElement("div");
+
+    heart.classList.add("heart");
+
+    const hearts = [
+        "💗",
+        "💖",
+        "💕",
+        "💓",
+        "💞",
+        "💘",
+        "🌸"
+    ];
+
+    heart.textContent =
+        hearts[
+            Math.floor(
+                Math.random() * hearts.length
+            )
+        ];
+
+    heart.style.left =
+        Math.random() * 100 + "%";
+
+    heart.style.fontSize =
+        15 + Math.random() * 25 + "px";
+
+    heart.style.animationDuration =
+        5 + Math.random() * 7 + "s";
+
+    container.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 13000);
+}
+
+setInterval(
+    createHeart,
+    450
+);
+
+
+/* SCROLL */
+
+function scrollToSection(id) {
+
+    document
+        .getElementById(id)
+        .scrollIntoView({
+            behavior: "smooth"
+        });
+}
+
+
+/* POPUP */
+
+function showLove() {
+
+    document
+        .getElementById("popup")
+        .classList.add("active");
+
+    for (let i = 0; i < 15; i++) {
+
+        setTimeout(
+            createHeart,
+            i * 80
+        );
+    }
+}
+
+
+function closeLove() {
+
+    document
+        .getElementById("popup")
+        .classList.remove("active");
+}
+
+
+/* KLIK LUAR POPUP */
+
+document
+    .getElementById("popup")
+    .addEventListener(
+        "click",
+        function(e) {
+
+            if (e.target === this) {
+                closeLove();
+            }
+
+        }
+    );
+
+
+/* PARALLAX */
+
+document.addEventListener(
+    "mousemove",
+    function(e) {
+
+        const x =
+            (e.clientX /
+            window.innerWidth - .5) * 10;
+
+        const y =
+            (e.clientY /
+            window.innerHeight - .5) * 10;
+
+        document
+            .querySelector(".glow1")
+            .style.transform =
+            `translate(${x}px,${y}px)`;
+
+        document
+            .querySelector(".glow2")
+            .style.transform =
+            `translate(${-x}px,${-y}px)`;
+    }
+);
+
+</script>
+
+</body>
+</html>
